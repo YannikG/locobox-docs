@@ -13,19 +13,30 @@ unlisted: true
 
 Diese Liste ergänzt die Qualitätssicherung aus dem Nutzerhandbuch-Workflow. Einträge nach Bedarf abhaken oder streichen.
 
-**Abgleichsbasis:** locobox2 **v2.1.0** (`4ea3cfa4`). Nicht den Feature-Branch-Tip verwenden.
+**Abgleichsbasis:** locobox2 **v2.2.0** (`ae3b8605`, Tag 2026-12-04). Nicht den Feature-Branch-Tip verwenden.
 
-- [ ] **UI-Wortlaut:** Schaltflächen- und Menübezeichnungen gegen die App am Tag `v2.1.0` prüfen (ohne technische Details zu dokumentieren).
+- [ ] **UI-Wortlaut:** Schaltflächen- und Menübezeichnungen gegen die laufende App am Tag `v2.2.0` prüfen (der Nachzug vom 06.12. stützt sich auf Specs, Journeys und `de-CH.json` am Tag, nicht auf einen Klickdurchgang).
 - [ ] **Neue Features:** Nach Produktreleases kurz prüfen, ob `docs/` und `sidebars.ts` noch zur Bedienung passen.
 
 ### Nachzug Release v2.1.0 (Priorität)
 
 - [x] `zuege/zuege.md` + `zuege-komposition.md`: Kartenraster, Zugangaben, Bezeichnung sperren/freigeben, Lean-Filter (Name / LüP / Artikelanzahl).
 - [x] `papierkorb/papierkorb.md` + `zuege/zuege.md`: Züge soft-delete, Register **Züge**, Wiederherstellen (alte «endgültig gelöscht»-Aussage entfernt).
-- [ ] `premium/abonnement.md` (+ ggf. `nutzung.md` / `premium.md`): Planwahl **monatlich** / **jährlich**, Intervallwechsel, Kundenportal.
-- [ ] `artikel/artikel-massenbearbeitung.md`: Kategorien gratis wählbar; Labels Premium; Premium-Hinweis an App-Text anpassen.
-- [ ] `artikel/artikel-liste.md`: Filter-Autocomplete Lager **Standort**, **Regal**, **Schachtel** (Anzeigespalten oft aus).
-- [ ] Eingebettete Artikeltabellen: Kategorienamen erwähnen (Zug-Komposition, Neueste Artikel, Decoder verknüpft).
+- [x] `premium/abonnement.md` (+ `nutzung.md` / `premium.md`): Planwahl **monatlich** / **jährlich**, Intervallwechsel, Kundenportal.
+- [x] `artikel/artikel-massenbearbeitung.md`: Kategorien gratis wählbar; Labels Premium; Premium-Hinweis an App-Text anpassen.
+- [x] `artikel/artikel-liste.md`: Filter-Autocomplete Lager **Standort**, **Regal**, **Schachtel** (Anzeigespalten oft aus).
+- [x] Eingebettete Artikeltabellen: Kategorienamen erwähnen (Zug-Komposition, Neueste Artikel, Decoder verknüpft).
+
+### Nachzug Release v2.2.0
+
+- [x] `generelles/generelles-erste-schritte.md`, `generelles-anmelden.md`, `app-installieren.md`, `einstellungen/konto.md`: Willkommensbildschirm statt Assistent, Registrierung mit zwei Einwilligungen, **Rechtliches**, Menü **App installieren** (Assistenten-Schritt entfällt).
+- [x] `artikel/artikel-bearbeiten.md`, `artikel-detailansicht.md`, `artikel-duplizieren.md`, `artikel-csv-import.md`: sechs Register, **Bemerkung**, **Ausstattung**, **Decoder-Schnittstelle**, **Garantie**.
+- [x] `artikel/artikel-liste.md`, `artikel-massenbearbeitung.md`, `artikel-labels.md`: **Alle Filter anzeigen**, Ausstattungsfilter, Schloss-Symbol bei Premium-Labels.
+- [x] `generelles/globale-suche.md`: Artikelsets. `generelles-faq.md`: Rechtstexte, «Nicht gefunden».
+- [x] `uebersicht/uebersicht.md`, `premium/*.md`: Leerzustand, Testphasen-Hinweis, Schloss-Symbol.
+- [x] Neu aufgenommen am 06.12. (Seed-Daten, Desktop 1366×900, hell, de-CH): Willkommensbildschirm (3), Nutzungsbedingungen, Rechtliches, Premium (Nutzung, aktiver Plan, Planwahl, Testphasen-Hinweis, Sperrsymbol), Alle Filter, Lager-Filter, Formular (Bemerkung, Ausstattung, Decoder-Schnittstelle, Garantie), Detail-Ausschnitt, Massenbearbeitung Kategorien, Suche mit Artikelsets, leere Übersicht, Drucken-Hub, Bestandsliste-Optionen, Kategorien-Dialog.
+- [ ] Offen: Aufnahme des Benutzermenüs mit **App installieren** (der Browser löst die Installationsabfrage in der Testumgebung nicht aus).
+- [ ] Entscheid offen: Aufnahmen der Bestandsscreens (Fensterrahmen, produktionsnahe Daten) sind älter als die Neuaufnahmen mit Seed-Daten; bei Bedarf alle Tier-1-Bilder im selben Stil neu aufnehmen.
 
 ## Screenshots
 
@@ -64,7 +75,7 @@ Ablage einheitlich unter `static/img/handbuch/<bereich>/`, im Markdown mit `![Be
 - [ ] `generelles/generelles-anmelden.md`: Anmeldebildschirm (Karte **Anmelden**, Wege E-Mail/Passwort + Google, «Passwort vergessen»).
 - [ ] `generelles/generelles-erste-schritte.md`: Karte **Locobox anpassen** + Assistent (Schritte Sprache/Währung/Artikeltabelle/App installieren/Premium).
 - [ ] `generelles/app-installieren.md`: Assistent-Schritt **App installieren** (Chromium mit **Jetzt installieren**) und Benutzermenü-Eintrag **App installieren**.
-- [ ] `drucken/drucken-uebersicht.md`: Hub mit vier Karten und Schaltfläche **Erstellen**.
-- [ ] `einstellungen/nutzung.md`: Premium-Seite (**Aktueller Plan**, **Nutzung nach Bereich** mit Balken).
-- [ ] `kategorien/kategorien.md`: Kategorien-Liste + Dialog «Neu Kategorien».
+- [x] `drucken/drucken-uebersicht.md`: Hub mit vier Karten und Schaltfläche **Erstellen** (`drucken-hub.webp`).
+- [x] `einstellungen/nutzung.md`: Premium-Seite (`premium-nutzung.webp`).
+- [x] `kategorien/kategorien.md`: Dialog «Neue Kategorie» (`kategorie-neu-dialog.webp`).
 - [ ] `artikel/artikel-csv-import.md`: Assistent-Screens (Datei, Zuordnung mit beiden Registern, Vorschau-Tabelle, Ausführen).

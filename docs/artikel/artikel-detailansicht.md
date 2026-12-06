@@ -35,16 +35,20 @@ Gelöschte Artikel werden in den [Papierkorb](../papierkorb/papierkorb.md) versc
 
 1. **Bilder**: **Hauptbild** und optional **Gespiegeltes Bild**, sofern vorhanden.
 2. Informationskarten im zweispaltigen Raster:
-   - **Allgemein**: **Hersteller**, **Artikelnummer**, allfällige **Set-Artikelnummer** mit Verlinkung zum [Artikelset](artikel-sets.md), **Kategorien**, zugewiesene [Labels](artikel-labels.md) als farbige Chips (oder **Keine**), **Verpackung** sowie **Massstab**.
+   - **Allgemein**: **Hersteller**, **Artikelnummer**, allfällige **Set-Artikelnummer** mit Verlinkung zum [Artikelset](artikel-sets.md), **Kategorien**, zugewiesene [Labels](artikel-labels.md) als farbige Chips (oder **Keine**), **Verpackung** sowie **Massstab**. Hat der Artikel eine **Bemerkung**, erscheint sie hier mit erhaltenen Zeilenumbrüchen; ohne Eintrag bleibt die Zeile leer.
    - **Rollmaterial**: **Eigentümer**, **Typ**, **Betriebsnummer**, **Vollständige Fahrzeugnummer** (**UIC** oder **Manuell**), **Farbe**, **Land** und **Epoche**.
-   - **Modell Details**: **Stromsystem**, **Mindestradius**, **Kupplung**, **Länge über Puffer**, **Breite**, **Höhe** (Masse in **mm**) sowie allfällige Dokumentlinks.
-   - **Decoder**: Übersicht der verknüpften Decoder mit Direktsprung in die jeweilige Decoder-Ansicht (siehe [Decoder](../decoder/decoder.md)).
+   - **Modell Details**: **Stromsystem**, **Mindestradius**, **Kupplung**, **Länge über Puffer**, **Breite**, **Höhe** (Masse in **mm**), **Ausstattung** (ein Symbol pro Merkmal, zum Beispiel für Innenbeleuchtung oder Rauchgenerator) sowie allfällige Dokumentlinks.
+   - **Decoder**: Übersicht der verknüpften Decoder mit Direktsprung in die jeweilige Decoder-Ansicht (siehe [Decoder](../decoder/decoder.md)). Unterhalb der Tabelle steht die **Decoder-Schnittstelle** des Artikels, zum Beispiel «Next18», oder bei einem verdrahteten Artikel «ohne Schnittstelle (verdrahtet)». Die Karte nimmt die ganze Breite ein.
    - **Finanzen**: **Kaufdatum**, **Kaufpreis**, **Zustand**, **Gekauft bei**, Verkaufsstatus **Verkauft** (**Ja** / **Nein**), allfälliger **Verkaufspreis**, **Verkaufsdatum** und **Verkauft an**. Ist ein verkaufter Artikel noch einem Zug zugeordnet, weist das System mit dem Text «Dieser Artikel ist noch mit einem Zug verknüpft» darauf hin.
+   - **Garantie**: erscheint, sobald zur Garantie etwas erfasst ist. Die Karte zeigt **Garantie** (**Ja** / **Nein**). Bei **Ja** folgen **Garantiebeginn**, **Garantieende** und, sofern ein Ende erfasst ist, der **Garantiestatus**: **Aktiv**, **Läuft bald ab** (in den letzten zwei Monaten bis zum Ende, Ende inklusive) oder **Abgelaufen**.
    - **Lager**: **Lagerort**, **Regal** und **Box**.
 3. **Verknüpfte Züge**: Auflistung aller Züge, in denen das Modell eingereiht ist, mit Verlinkung zur [Zug-Ansicht](../zuege/zuege.md).
 4. **Metadaten**: Technische Zusatzinformationen zum Datensatz (Erstellungsdatum, Änderungsstand).
 
+![Ausschnitt der Detailansicht mit Ausstattung, Bemerkung und dem Garantiestatus «Aktiv»](/img/handbuch/artikel/artikel-detail-garantie-ausschnitt.webp)
+
 ## Besonderheiten
 
+- Die Detailansicht lädt den Artikel bei jedem Aufruf frisch vom Server und zeigt deshalb nach dem Speichern immer den aktuellen Stand.
 - Gelöschte [Kategorien](../kategorien/kategorien.md) bleiben am Artikel sichtbar, werden aber mit dem Hinweis «Diese Kategorie ist gelöscht und wird in den Kategorien nicht mehr aufgelistet.» markiert.
 - Zur Duplizierfunktion siehe [Artikel duplizieren](artikel-duplizieren.md).

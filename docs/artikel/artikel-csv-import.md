@@ -34,7 +34,12 @@ Unter **CSV-Format Hilfe** sind die Formatvorgaben für Datentypen aufgeführt:
 - **Ländercodes:** Zweistellige ISO-Kürzel (beispielsweise `CH`, `DE`, `FR`). Historische Kennungen: `DD` für DDR, `SU` für Sowjetunion, `YU` für Jugoslawien.
 - **Stromsystem:** Textangaben oder Zahlencodes gemäss Anleitung (**Andere**, **DC**, **AC**).
 - **Massstab:** Definierte Modellbaukürzel wie `H0`, `N`, `Z`. Unbekannte Werte bleiben leer.
-- **Verpackung und Zustand:** Zulässige Bezeichnungen gemäss Werteliste (**OVP**, **Gebraucht**).
+- **Verpackung:** Name oder Code, zum Beispiel `OVP` oder `10`. Gültig sind **OVP** (10), **Ersatzverpackung** (20), **Keine Verpackung** (30) und **Nicht angegeben**.
+- **Zustand:** Name oder Code, zum Beispiel `Gebraucht` oder `20`. Gültig sind **Neu** (10), **Gebraucht** (20), **Revidiert** (30) und **Beschädigt** (40).
+- **Ausstattung:** Mehrere Werte mit `|` oder `;` trennen. Gültig sind **Innenbeleuchtung**, **Schlusslicht**, **Rauchgenerator** und **Digitaler Stromabnehmer** (auch in der englischen Schreibweise `interior_lighting`, `tail_light`, `smoke_generator`, `digital_pantograph`). Eine leere Zelle bedeutet keine Ausstattung; unbekannte Werte meldet die Vorschau als Zeilenfehler.
+- **Bemerkung:** Freier Text, auch über mehrere Zeilen. Mehrzeilige Werte in Anführungszeichen setzen, damit die Zeilenumbrüche erhalten bleiben. Spaltenüberschriften wie `Bemerkung`, `Bemerkungen`, `notes` oder `comment` erkennt die Zuordnung automatisch.
+- **Decoder-Schnittstelle:** Ein Text wie `Next18` oder `PluX22` setzt die Schnittstelle auf **Ja** mit dieser Bezeichnung. Eine Angabe wie «ohne Schnittstelle (verdrahtet)» setzt **Hat Decoder-Schnittstelle** auf **Nein**. Als Spaltenüberschrift erkennt die Zuordnung zum Beispiel `Decoder-Schnittstelle` oder `Schnittstelle`.
+- **Garantie:** Optional lassen sich der Schalter **Garantie** sowie **Garantiebeginn** und **Garantieende** über eigene Spalten importieren.
 
 Kann die Datei technisch nicht analysiert werden, erscheint der Hinweis **Die CSV-Datei konnte nicht verarbeitet werden.**
 

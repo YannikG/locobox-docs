@@ -12,8 +12,10 @@ Locobox speichert Bestände kontobasiert. Nach der Anmeldung sind ausschliesslic
 ## Anmelden
 
 1. Locobox im Browser aufrufen (beispielsweise [app.locobox.ch](https://app.locobox.ch)).
-2. Ohne bestehende Sitzung leitet die Web-App zur Anmeldemaske weiter (Kartenüberschrift **Anmelden**). Kurzzeitig erscheint die Statusmeldung «Weiterleitung zur Anmeldung…».
+2. Ohne bestehende Sitzung öffnet sich der Willkommensbildschirm. Dort bei «Bereits ein Konto?» auf **Anmelden** klicken. Kurzzeitig erscheint die Statusmeldung «Weiterleitung zur Anmeldung…», danach der Anmeldebildschirm (Kartenüberschrift **Anmelden**).
 3. Die Schritte auf dem Anmeldebildschirm ausführen.
+
+Ein neues Konto entsteht nicht hier, sondern im Willkommensbildschirm über **Kostenlos registrieren** ([Erste Schritte](./generelles-erste-schritte.md)).
 
 Unterstützte Anmeldeverfahren:
 
@@ -26,7 +28,7 @@ Nach erfolgreicher Anmeldung erscheint in der Regel die [Übersicht](../uebersic
 
 ## Erster Besuch
 
-Beim ersten Aufruf nach der Registrierung kann die Hinweiskarte **Locobox anpassen** erscheinen. Über **Einrichtung starten** lässt sich die **Ersteinrichtung** öffnen, über **Später** wird der Dialog ausgeblendet. Der Ablauf im Detail sowie Möglichkeiten zum erneuten Start: [Konto → Ersteinrichtung](../einstellungen/konto.md#ersteinrichtung). Schnelleinstieg: [Erste Schritte](generelles-erste-schritte.md).
+Neue Nutzer erfassen auf dem Willkommensbildschirm zuerst ihr erstes Modell und registrieren sich danach (zwei Kontrollkästchen zu Nutzungsbedingungen und Datenschutzerklärung). Der Ablauf im Detail: [Erste Schritte](generelles-erste-schritte.md). Ändern sich die Nutzungsbedingungen oder die Datenschutzerklärung, verlangt Locobox bei der nächsten Anmeldung erneut eine Bestätigung ([Nutzungsbedingungen und Datenschutz](generelles-erste-schritte.md#nutzungsbedingungen-und-datenschutz)).
 
 ## Abmelden
 

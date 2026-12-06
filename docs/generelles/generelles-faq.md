@@ -15,7 +15,7 @@ Diese Übersicht behandelt wiederkehrende Fragestellungen und typische Problemsi
 <summary>Anmeldung nicht möglich</summary>
 
 1. Prüfen, ob ein unterstützter Browser in aktueller Version vorliegt: [Welcher Browser für Locobox?](./generelles-browser-kompatibilitaet.md).
-2. Die Anwendungsadresse erneut aufrufen. Nach der kurzen Einblendung «Weiterleitung zur Anmeldung…» erscheint das Anmeldefenster mit der Beschriftung **Anmelden**.
+2. Die Anwendungsadresse erneut aufrufen. Es öffnet sich der Willkommensbildschirm; dort **Anmelden** wählen. Nach der kurzen Einblendung «Weiterleitung zur Anmeldung…» erscheint das Anmeldefenster mit der Beschriftung **Anmelden**.
 3. Das zur Registrierung verwendete Verfahren wählen: **E-Mail und Passwort** oder **Google**.
 
 Details: [Anmelden und abmelden](./generelles-anmelden.md).
@@ -28,10 +28,26 @@ Details: [Anmelden und abmelden](./generelles-anmelden.md).
 Das Vorgehen unterscheidet sich nach Anmeldemethode und Sitzungsstatus:
 
 - **Ohne aktive Sitzung (E-Mail und Passwort):** Auf dem Anmeldebildschirm **Passwort vergessen** betätigen und den Anweisungen folgen. Das System stellt eine E-Mail mit einem Rücksetzlink zu.
-- **Mit aktiver Sitzung (E-Mail und Passwort):** Unter **Einstellungen** → **Konto** die Option **Passwort zurücksetzen** anwählen. Nach Versand der E-Mail erfolgt eine Abmeldung. Der Link in der E-Mail führt zum Dialog für ein neues Passwort.
+- **Mit aktiver Sitzung (E-Mail und Passwort):** Unter **Einstellungen** → **Persönliche Daten** die Option **Passwort zurücksetzen** anwählen. Nach Versand der E-Mail erfolgt eine Abmeldung. Der Link in der E-Mail führt zum Dialog für ein neues Passwort.
 - **Google:** Die Passwortverwaltung liegt bei Google und kann nicht über Locobox erfolgen.
 
 Details: [Konto verwalten](../einstellungen/konto.md).
+
+</details>
+
+<details>
+<summary>Nutzungsbedingungen erneut bestätigen</summary>
+
+Ändert sich ein Rechtstext, erscheint nach der Anmeldung die Seite «Nutzungsbedingungen und Datenschutz». Mit **Akzeptieren** (nach Anhaken aller aufgeführten Kontrollkästchen) geht es weiter, **Abmelden** beendet die Sitzung. Die zuletzt akzeptierte Fassung steht unter **Einstellungen** → **Persönliche Daten** im Abschnitt **Rechtliches**.
+
+Details: [Nutzungsbedingungen und Datenschutz](./generelles-erste-schritte.md#nutzungsbedingungen-und-datenschutz).
+
+</details>
+
+<details>
+<summary>Meldung «Nicht gefunden»</summary>
+
+Wer die Adresse eines Eintrags aufruft, der nicht (mehr) existiert, etwa nach dem Löschen oder bei einem alten Lesezeichen, sieht «Nicht gefunden» mit dem Text «Dieser Eintrag ist nicht vorhanden.». Die Schaltfläche **Zur Liste** führt zur Übersicht des Bereichs zurück. Gelöschte Einträge liegen im [Papierkorb](../papierkorb/papierkorb.md).
 
 </details>
 
@@ -116,7 +132,7 @@ Details: [Globale Suche](./globale-suche.md).
 <details>
 <summary>Installation als Desktop- oder Mobilanwendung</summary>
 
-Die Einrichtung erfolgt entweder im Zuge der **Ersteinrichtung** (Schritt **App installieren**) oder über die Funktion **App installieren** im **Benutzermenü**. In Chrome und Edge blendet der Browser **Jetzt installieren** ein. Unter Safari führt der Weg über **Teilen** → **Zum Dock hinzufügen**. Desktop-Versionen von Firefox unterstützen keine direkte Anwendungsinstallation.
+Die Einrichtung erfolgt über den Menüpunkt **App installieren** im **Benutzermenü**. Er erscheint in Chrome, Edge und vergleichbaren Browsern, solange Locobox noch nicht als App läuft. In Safari und im Desktop-Firefox gibt es den Menüpunkt nicht.
 
 Details: [App installieren](./app-installieren.md).
 

@@ -61,6 +61,7 @@ Ein Decoder lässt sich direkt mit einem [Artikel](../artikel/artikel.md) verkn�
 - Bei der Erfassung oder unter **Bearbeiten** steht das Auswahlfeld **Artikel verknüpfen** bereit. Besteht bereits eine Zuordnung, muss diese vor einer Neuzuordnung zunächst gelöst werden.
 - In der Detailansicht führt der Abschnitt **Verknüpfte Artikel** aktive Zuordnungen auf, die sich dort ansteuern oder trennen lassen.
 - In der Artikel-Detailansicht ist die Verbindung spiegelbildlich hinterlegt.
+- Die Tabelle **Verknüpfte Artikel** zeigt auch die Namen der **Kategorien** des Artikels.
 
 ## Adressen
 

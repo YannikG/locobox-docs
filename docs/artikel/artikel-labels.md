@@ -17,9 +17,9 @@ import LimitsPlanNote from '@site/src/components/LimitsPlanNote';
 
 ## Funktionsumfang nach Tarif
 
-- **Labels erstellen, anpassen und entfernen:** Erfordert ein aktives **Premium-Abonnement**. Ohne Premium erscheint ein entsprechender Hinweiskasten.
+- **Labels erstellen, anpassen und entfernen:** Erfordert ein aktives **Premium-Abonnement**. Ohne Premium bleiben die Felder sichtbar und tragen ein Schloss-Symbol; ein Klick öffnet den Hinweis auf Premium.
 - **Bestehende Labels zuweisen und entfernen:** Ist uneingeschränkt im **Gratisplan** möglich.
-- **Filtern nach Labels:** (in Listen, Kompositionen und Druckansichten) Ist als **Premium-Funktion** hinterlegt; der Hinweistext lautet «Labelfilter sind ein Premium-Feature.».
+- **Filtern nach Labels:** In der [Artikelliste](artikel-liste.md) und in den Auswahllisten der Berichte ist die Labelleiste eine **Premium-Funktion**. Ohne Premium bleibt sie als Vorschau sichtbar, mit Schloss-Symbol. Die Bestandsliste ([Sammlungsverzeichnis](../drucken/sammlungsverzeichnis.md)) bietet keinen Labelfilter.
 
 Nach einem Wechsel vom Premium-Tarif in den Gratisplan bleiben vorhandene Labels und Zuweisungen vollständig sichtbar und können Artikeln weiterhin zugeordnet werden. Das Neuerstellen, Löschen, Filtern sowie die Sammelzuweisung über die Massenbearbeitung sind dann deaktiviert.
 

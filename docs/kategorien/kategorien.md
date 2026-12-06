@@ -30,11 +30,14 @@ Die Symbolleiste enthält **Zurück** und **Neu**. Sind noch keine Kategorien vo
 
 ## Kategorie anlegen oder bearbeiten
 
-1. **Neu** öffnet das Erfassungsfenster mit dem Titel **Neu Kategorien**.
+1. **Neu** öffnet das Erfassungsfenster mit dem Titel **Neue Kategorie**.
+
+   ![Kategorien-Liste mit geöffnetem Dialog «Neue Kategorie»](/img/handbuch/kategorien/kategorie-neu-dialog.webp)
+
 2. **Name** ist ein Pflichtfeld (Hinweis «Name ist erforderlich.»). **Beschreibung** ist optional.
 3. Die Schaltfläche **Speichern** legt die Kategorie an; **Abbrechen** verwirft die Eingaben.
 
-Zur Anpassung einer bestehenden Kategorie dient die Zeilenaktion **Bearbeiten** (Fenstertitel **Bearbeiten Kategorien**). Nach Eingabe der Anpassungen erfolgt die Sicherung über **Speichern**.
+Zur Anpassung einer bestehenden Kategorie dient die Zeilenaktion **Bearbeiten** (Fenstertitel **Kategorie bearbeiten**). Nach Eingabe der Anpassungen erfolgt die Sicherung über **Speichern**.
 
 Neue sowie modifizierte Kategorien stehen unmittelbar in den Auswahllisten der Artikelmaske sowie in den Filtern der [Artikelliste](../artikel/artikel-liste.md) bereit.
 

@@ -12,7 +12,7 @@ description: Konto, Sprache, Design, Tarife, Anzeigeoptionen und Systeminformati
 
 | Gruppe | Eintrag in der App | Handbuch |
 | ------ | ------------------ | -------- |
-| **Konto** | Konto | [Konto](./konto.md) |
+| **Konto** | Persönliche Daten (Profil, Ersteinrichtung, Rechtliches) | [Konto](./konto.md) |
 | **Sprache und Design** | Sprache und Design | [Sprache](./sprache.md) |
 | **Premium** | Premium | [Nutzung und Abo](./nutzung.md) |
 | **Sammlung** | Anzeigewährung | [Währung](./waehrung.md) |
@@ -37,4 +37,4 @@ Beim Verlassen der Konfigurationsseiten **Artikelliste** oder **Globale Suche** 
 
 ## Ersteinrichtung
 
-Die Basiseinstellungen (Sprache, Währung, Standardspalten) lassen sich alternativ über den Assistenten **Ersteinrichtung** durchlaufen. Einzelheiten zum Ablauf und zum erneuten Aufruf: [Konto → Ersteinrichtung](./konto.md#ersteinrichtung).
+Das erste Modell und die Währung lassen sich über die Karte **Ersteinrichtung** unter **Persönliche Daten** erneut erfassen. Einzelheiten: [Konto → Ersteinrichtung](./konto.md#ersteinrichtung). Welche Version der Nutzungsbedingungen und der Datenschutzerklärung gilt, steht im selben Bereich unter [Rechtliches](./konto.md#rechtliches).

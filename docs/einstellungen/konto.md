@@ -2,12 +2,12 @@
 sidebar_position: 1
 id: konto
 title: Konto verwalten
-description: Benutzerprofil, Authentifizierungsmethode, Passwortverwaltung und Ersteinrichtungsassistent.
+description: Benutzerprofil, Authentifizierungsmethode, Passwortverwaltung, akzeptierte Rechtstexte und Ersteinrichtung.
 ---
 
 # Konto verwalten
 
-Unter **Einstellungen** → **Konto** stehen zwei Funktionskarten bereit: **Profil** und **Ersteinrichtung**.
+Unter **Einstellungen** → **Persönliche Daten** stehen die Funktionskarten **Profil**, **Ersteinrichtung** und der Abschnitt **Rechtliches** bereit.
 
 ## Profil
 
@@ -38,11 +38,18 @@ Bei Konten mit Google-Authentifizierung erfolgt die Passwortverwaltung ausschlie
 
 ## Ersteinrichtung {/* #ersteinrichtung */}
 
-Die Karte **Ersteinrichtung** dient der Konfiguration der Grundeinstellungen. Der Beschreibungstext lautet: «Starten Sie die Ersteinrichtung erneut, wenn Sie Stammdaten oder Grundeinstellungen der Sammlung anpassen möchten.».
+Die Karte **Ersteinrichtung** öffnet den Willkommensbildschirm, in dem ein Modell erfasst und die Anzeigewährung festgelegt wird. Der Beschreibungstext lautet: «Starten Sie die Ersteinrichtung erneut, wenn Sie Stammdaten oder Grundeinstellungen der Sammlung anpassen möchten.».
 
 - **Einrichtung starten:** Steht zur Verfügung, solange die Ersteinrichtung noch offen ist.
-- **Ersteinrichtung erneut starten:** Erlaubt die nachträgliche Wiederholung aller Einrichtungsschritte bei bereits abgeschlossenem oder übersprungenem Assistenten.
+- **Ersteinrichtung erneut starten:** Erlaubt die nachträgliche Wiederholung bei bereits abgeschlossener oder übersprungener Einrichtung.
 
-Der Assistent führt strukturiert durch **Sprache**, **Währung**, **Artikeltabelle**, optional **App installieren** sowie einen kurzen **Premium**-Hinweis. Die Schaltfläche **Einrichtung abschliessen** schliesst den Assistenten ab und entfernt die Hinweiskarte von der Startseite. Alle Parameter bleiben jederzeit unter **Einstellungen** editierbar.
+Beide Schaltflächen öffnen die Schritte **Modell**, **Rollmaterial und Modell** und **Einrichten**. Der Ablauf steht unter [Erste Schritte](../generelles/generelles-erste-schritte.md). Sprache, Währung und Tabellenspalten bleiben jederzeit unter **Einstellungen** editierbar: [Sprache und Design](./sprache.md), [Währung](./waehrung.md), [Anzeigeeinstellungen](./anzeigeeinstellungen.md). Die Anwendung lässt sich ausserdem über das **Benutzermenü** installieren: [App installieren](../generelles/app-installieren.md).
 
-Details zur Anwendungsinstallation: [App installieren](../generelles/app-installieren.md). Spracheinstellungen und Tabellenkonfiguration: [Sprache und Design](./sprache.md), [Anzeigeeinstellungen](./anzeigeeinstellungen.md).
+## Rechtliches {/* #rechtliches */}
+
+Der Abschnitt **Rechtliches** zeigt für die **Nutzungsbedingungen** und die **Datenschutzerklärung**, welche Fassung zuletzt akzeptiert wurde (Format «Version …, akzeptiert am …» mit Datum und Uhrzeit; die Version entspricht dem Datum, ab dem der Text gilt). Der Eintrag verlinkt auf die jeweilige Fassung. Ohne Zustimmung steht «Noch nicht akzeptiert».
+
+![Abschnitt «Rechtliches» mit Version und Datum der akzeptierten Nutzungsbedingungen und Datenschutzerklärung](/img/handbuch/einstellungen/konto-rechtliches.webp)
+ Lässt sich die Angabe nicht laden, erscheint «Konnte nicht geladen werden.».
+
+Wann Locobox eine neue Bestätigung verlangt: [Nutzungsbedingungen und Datenschutz](../generelles/generelles-erste-schritte.md#nutzungsbedingungen-und-datenschutz).
