@@ -19,7 +19,7 @@ Weist ein neuer Artikel grosse Ähnlichkeiten mit einem bestehenden Modell auf, 
 
 | Wird übernommen | Wird nicht übernommen |
 | --------------- | --------------------- |
-| Stammdaten (Hersteller, Artikelnummer, Rollmaterial, Modell Details, Finanzen, Lager) | Verknüpfung zu **Decodern** |
+| Stammdaten (Hersteller, Artikelnummer, **Bemerkung**, Rollmaterial, Modell Details mit **Ausstattung** und **Decoder-Schnittstelle**, Finanzen, **Garantie**, Lager) | Verknüpfung zu **Decodern** |
 | **Bilder** (**Hauptbild** und **Gespiegeltes Bild**) | Einreihung in **Züge** (Zuweisung erfolgt separat) |
 | **Kategorien** | **Labels** |
 | | Verknüpfung zu einem **Artikelset** |

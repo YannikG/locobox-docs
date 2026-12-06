@@ -19,13 +19,15 @@ Die Bestandsliste erfordert ein aktives Premium-Abonnement. Im Gratisplan verwei
 
 Über **Drucken** → **Bestandsliste** öffnet sich die Konfigurationsseite. Dort lassen sich Deckblatt- und Tabelleneinstellungen definieren. Die Schaltfläche **PDF erzeugen** startet die Erstellung (Dateiname `bestandsliste.pdf`).
 
-Eine manuelle Artikelauswahl entfällt: Alle unverkaufte Artikel werden vollständig in das Dokument übernommen, sortiert nach **Hersteller** und **Artikelnummer**. Optional lässt sich der Umfang über Labels eingrenzen.
+Eine manuelle Artikelauswahl entfällt: Alle unverkaufte Artikel werden vollständig in das Dokument übernommen, sortiert nach **Hersteller** und **Artikelnummer**.
 
 Der Hinweistext auf der Konfigurationsseite lautet: «Alle nicht verkauften Artikel werden in das PDF aufgenommen. Optional können Sie Deckblatt-Felder anpassen.».
 
 ## Optionen
 
 ### Deckblatt
+
+![Optionsseite der Bestandsliste mit den Deckblattfeldern](/img/handbuch/drucken/sammlungsverzeichnis-optionen.webp)
 
 Unter **Optionen** stehen folgende Deckblattfelder zur Verfügung:
 

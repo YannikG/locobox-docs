@@ -20,7 +20,10 @@ Die Seite umfasst drei Register: **Übersicht**, **Finanzen** und **Datenqualit�
 
 - Drei Kennzahlenkarten: **Artikel im Bestand**, **Bahngesellschaften** und **Länder**.
 - Unter **Artikel im Bestand** steht die Monatsaktivität im Format **+N / −N diesen Monat**: plus für neu angelegte Artikel, minus für in den Papierkorb verschobene Artikel. Verkäufe fliessen nicht in den Minuswert ein.
-- Darunter befindet sich die Liste **Neueste Artikel** (Tabelle am Desktop, Karten auf dem Smartphone). Ein Klick oder Antippen öffnet den jeweiligen Eintrag.
+- Darunter befindet sich die Liste **Neueste Artikel** (Tabelle am Desktop, Karten auf dem Smartphone) mit den Namen der zugeordneten **Kategorien**. Ein Klick oder Antippen öffnet den jeweiligen Eintrag.
+- Enthält die Sammlung noch keinen Artikel (verkaufte Artikel zählen mit), erscheint über der leeren Liste der Hinweis «Noch keine Modelle in der Sammlung.» mit der Schaltfläche **Erstes Modell erfassen**. Sie öffnet das Erfassungsformular.
+
+![Übersicht einer leeren Sammlung mit dem Hinweis «Noch keine Modelle in der Sammlung.», der Schaltfläche «Erstes Modell erfassen» und der leeren Liste «Neueste Artikel»](/img/handbuch/uebersicht/dashboard-leer.webp)
 - Beim Aufrufen lädt die Seite aktuelle Kennzahlen und die neuesten Artikel.
 
 ## Registerkarte «Finanzen»
@@ -56,7 +59,8 @@ Zwei weitere Typen setzen ein bezahltes Premium-Abonnement oder die laufende Kul
 
 ## Hinweise auf der Startseite
 
-- **Locobox anpassen:** Beim ersten Aufruf kann eine Karte mit dieser Bezeichnung erscheinen. Über **Einrichtung starten** lässt sich die Ersteinrichtung inklusive optionaler App-Installation aufrufen, mit **Später** wird der Hinweis ausgeblendet. Weitere Erläuterungen dazu unter [Erste Schritte](../generelles/generelles-erste-schritte.md) und [App installieren](../generelles/app-installieren.md).
+- **Erster Aufruf:** Ein neues Konto ohne Artikel und ohne abgeschlossene Einrichtung öffnet statt der Übersicht den Willkommensbildschirm, in dem das erste Modell erfasst wird. Der Ablauf steht unter [Erste Schritte](../generelles/generelles-erste-schritte.md).
+- **Ende der Testphase:** Neue Konten starten mit einer Premium-Testphase. Kurz vor dem Ende erscheint oben der Hinweis «Ihre Premium-Testphase endet …» mit dem Enddatum, dem Zusatz «Danach gilt automatisch der Gratisplan. Es wird nichts verrechnet, und Ihre Daten bleiben erhalten.» und einer Liste der Folgen, die das Konto betreffen: Bereiche, in denen im Gratisplan keine neuen Einträge möglich wären («Im Gratisplan können Sie hier keine neuen Einträge erfassen:»), und Funktionen, die nur mit Premium laufen (zum Beispiel erfasste Labels). **Pläne ansehen** öffnet die Premium-Seite, **Ausblenden** schliesst den Hinweis. Auf der Premium-Seite steht derselbe Hinweis ohne Schaltflächen. Mehr dazu unter [Abonnement](../premium/abonnement.md).
 - **Premium-Kulanzfrist:** Während einer aktiven Kulanzfrist nach Ablauf eines Abonnements erscheint am oberen Seitenrand der Systemhinweis «Ihre Premium-Kulanzfrist hat begonnen» mit einer Option zur Erneuerung.
 - **Artikel aus Link übernehmen:** Bei der Übernahme von Artikeldaten über das Web kann der Bestätigungsdialog **Angaben prüfen** erscheinen. Ein Klick auf **Weiter zum Formular** leitet zur Erfassungsmaske weiter; die dauerhafte Speicherung erfolgt erst dort.
 

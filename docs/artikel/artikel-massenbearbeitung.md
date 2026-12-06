@@ -40,10 +40,14 @@ In dieser Phase wird bestimmt, welche Attribute bei den selektierten Datensätze
 
 - Über das Dropdown **Felder auswählen** werden die Zielfelder definiert.
 - Nicht sämtliche Datenfelder sind für Sammeländerungen freigegeben. Komplexe Relationen, reine Anzeigespalten sowie interne Identifikatoren sind davon ausgenommen.
-- Ohne aktives Premium-Abonnement gilt die Beschränkung: «Nicht-Premium: Nur Felder aus Modell Details sind für Massenbearbeitung verfügbar.».
-- Das Feld **Labels** ist Abonnenten vorbehalten und dient dem Zuweisen oder Entfernen von [Labels](artikel-labels.md) (Hinweistext: «Wählen Sie Arbeitsflow-Labels für alle ausgewählten Artikel aus.»).
+- Im Gratisplan stehen die Felder aus **Modell Details** und die **Kategorien** zur Verfügung. Der Hinweis lautet: «Nicht-Premium: Modell Details und Kategorien sind verfügbar; Labels brauchen Premium.».
+- Das Feld **Kategorien** weist allen ausgewählten Artikeln dieselben [Kategorien](../kategorien/kategorien.md) zu (Hinweistext: «Wählen Sie Kategorien für alle ausgewählten Artikel aus.»). Es ersetzt die bisherigen Kategorien der Artikel.
+- Das Feld **Labels** ist Abonnenten vorbehalten und dient dem Zuweisen oder Entfernen von [Labels](artikel-labels.md) (Hinweistext: «Wählen Sie Labels für alle ausgewählten Artikel aus.»).
+- Das Feld **Ausstattung** (unter **Modell Details**) kennt statt **Wert setzen** die Modi **Hinzufügen** und **Entfernen**. Die Vorschau zeigt die Ausstattung, die danach am Artikel steht; andere Modell Details bleiben unverändert. **Bemerkung**, **Garantie** und **Decoder-Schnittstelle** lassen sich nicht in Masse bearbeiten.
 
 Die Freigabe für den nächsten Schritt erfolgt, sobald mindestens ein Zielfeld gewählt ist.
+
+![Massenbearbeitung im Gratisplan mit dem Feld «Kategorien» und gewählter Kategorie](/img/handbuch/artikel/massenbearbeitung-kategorien.webp)
 
 ## Schritt 3: Werte setzen
 
@@ -54,9 +58,11 @@ Für jedes ausgewählte Feld wird die gewünschte Operation festgelegt:
 | Modus in der Anwendung | Auswirkung |
 |---|---|
 | **Wert setzen** | Der hinterlegte Wert wird in alle ausgewählten Artikel geschrieben. |
-| **Wert löschen** | Der bestehende Feldinhalt wird bei allen ausgewählten Artikeln entfernt (auf leer gesetzt). |
+| **Wert löschen** | Der bestehende Feldinhalt wird bei allen ausgewählten Artikeln entfernt (auf leer gesetzt). Bei **Kategorien** löst das System alle Zuordnungen. |
 
 Beim Modus **Wert löschen** blendet das System folgenden Hinweis ein: «Aktueller Wert wird bei allen ausgewählten Artikeln gelöscht.».
+
+Beim Modus **Wert setzen** verlangt **Kategorien** mindestens eine Auswahl.
 
 **Einschränkung:** Für die Pflichtfelder **Hersteller** und **Artikelnummer** steht ausschliesslich **Wert setzen** zur Verfügung; **Wert löschen** ist deaktiviert.
 

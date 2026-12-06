@@ -26,7 +26,7 @@ Die Übersichtstabelle listet alle aktiven Artikelsets auf. Über die Zeilenakti
 ## Neues Set erfassen
 
 1. In der Listenansicht die Schaltfläche **Artikelset erstellen** betätigen.
-2. Im Register **Allgemein** die Pflichtangaben **Hersteller** und **Artikelnummer** eingeben sowie optional eine **Beschreibung** hinterlegen.
+2. Im Register **Allgemein** die Pflichtangaben **Hersteller** und **Artikelnummer** eingeben sowie optional eine **Beschreibung** hinterlegen. Beide Pflichtfelder schlagen beim Tippen vorhandene Hersteller beziehungsweise Set-Artikelnummern vor.
 3. In den Registern **Finanzen** und **Lager** allfällige Stammdaten ergänzen.
 4. Mit **Speichern** abschliessen.
 
@@ -59,6 +59,8 @@ Hinzugefügte oder entfernte Artikel gelten zunächst als vorgemerkt. Die dauerh
 ## Set-Detailansicht
 
 ![Artikelset-Detailansicht mit Finanzen, Lager und Tabelle der Set-Artikel](/img/handbuch/artikel/artikelset-detailansicht.webp)
+
+Am verknüpften Artikel zeigen Detailansicht und Bearbeitung in der Katalogzeile den Hersteller und die Artikelnummer des Sets.
 
 Die Detailansicht eines Artikelsets ist eine Leseansicht mit Stammdatenkopf (Hersteller, Artikelnummer, Beschreibung), Informationskarten für Finanzen und Lager sowie der Tabelle der enthaltenen Modelle mit Absprung in die Artikeldetails.
 

@@ -8,6 +8,8 @@ description: Übersicht aller PDF-Auswertungen und Berichte in Locobox.
 
 Unter **Drucken** im Hauptmenü stehen strukturierte PDF-Auswertungen für den Sammlungsbestand bereit. Jede Funktionskarte weist Titel, Kurzbeschreibung sowie die Schaltfläche **Erstellen** aus. Bei Berichten mit Premium-Voraussetzung ist die Aktion entsprechend gekennzeichnet; ohne aktiven Tarif öffnet ein Klick die Tarifübersicht.
 
+![Drucken-Hub mit den Karten Adressliste, QR Code Raster, Bestandsliste und Verkaufsliste, jeweils mit der Schaltfläche «Erstellen»](/img/handbuch/drucken/drucken-hub.webp)
+
 | Bericht in der App | Kurzbeschreibung in der App | Handbuch | Premium |
 | ------------------ | --------------------------- | -------- | ------- |
 | Adressliste | PDF mit Bild, Artikelangaben und allen Decoder-Adressen pro Artikel. | [Adressliste drucken](adressliste.md) | Nein |
