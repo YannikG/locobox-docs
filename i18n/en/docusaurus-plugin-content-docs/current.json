@@ -1,0 +1,34 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.handbuchSidebar.category.Generelles": {
+    "message": "General",
+    "description": "The label for category 'Generelles' in sidebar 'handbuchSidebar'"
+  },
+  "sidebar.handbuchSidebar.category.Artikel": {
+    "message": "Articles",
+    "description": "The label for category 'Artikel' in sidebar 'handbuchSidebar'"
+  },
+  "sidebar.handbuchSidebar.category.Züge": {
+    "message": "Trains",
+    "description": "The label for category 'Züge' in sidebar 'handbuchSidebar'"
+  },
+  "sidebar.handbuchSidebar.category.Decoder": {
+    "message": "Decoder",
+    "description": "The label for category 'Decoder' in sidebar 'handbuchSidebar'"
+  },
+  "sidebar.handbuchSidebar.category.Drucken": {
+    "message": "Print",
+    "description": "The label for category 'Drucken' in sidebar 'handbuchSidebar'"
+  },
+  "sidebar.handbuchSidebar.category.Premium": {
+    "message": "Premium",
+    "description": "The label for category 'Premium' in sidebar 'handbuchSidebar'"
+  },
+  "sidebar.handbuchSidebar.category.Einstellungen": {
+    "message": "Settings",
+    "description": "The label for category 'Einstellungen' in sidebar 'handbuchSidebar'"
+  }
+}

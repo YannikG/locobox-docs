@@ -4,9 +4,13 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+const isEn = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+
 const config: Config = {
-  title: 'Locobox Dokumentation',
-  tagline: 'Modelleisenbahn-Verwaltung mit System.',
+  title: isEn ? 'Locobox Documentation' : 'Locobox Dokumentation',
+  tagline: isEn
+    ? 'Model railway collection management, done properly.'
+    : 'Modelleisenbahn-Verwaltung mit System.',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -28,7 +32,11 @@ const config: Config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'de',
-    locales: ['de'],
+    locales: ['de', 'en'],
+    localeConfigs: {
+      de: {label: 'Deutsch', htmlLang: 'de-CH'},
+      en: {label: 'English', htmlLang: 'en'},
+    },
   },
 
   presets: [
@@ -60,7 +68,7 @@ const config: Config = {
         indexDocs: true,
         indexBlog: false,
         indexPages: true,
-        language: ['de'],
+        language: ['de', 'en'],
         hashed: true,
       },
     ],
@@ -130,6 +138,10 @@ const config: Config = {
         },
         {
           type: 'search',
+          position: 'right',
+        },
+        {
+          type: 'localeDropdown',
           position: 'right',
         },
         {

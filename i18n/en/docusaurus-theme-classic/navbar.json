@@ -1,0 +1,70 @@
+{
+  "title": {
+    "message": "Locobox Docs",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Locobox Logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Übersicht": {
+    "message": "Overview",
+    "description": "Navbar item with label Übersicht"
+  },
+  "item.label.Sammlung": {
+    "message": "Collection",
+    "description": "Navbar item with label Sammlung"
+  },
+  "item.label.Züge": {
+    "message": "Trains",
+    "description": "Navbar item with label Züge"
+  },
+  "item.label.Drucken": {
+    "message": "Print",
+    "description": "Navbar item with label Drucken"
+  },
+  "item.label.Mehr": {
+    "message": "More",
+    "description": "Navbar item with label Mehr"
+  },
+  "item.label.Links": {
+    "message": "Links",
+    "description": "Navbar item with label Links"
+  },
+  "item.label.Artikel": {
+    "message": "Articles",
+    "description": "Navbar item with label Artikel"
+  },
+  "item.label.Decoder": {
+    "message": "Decoder",
+    "description": "Navbar item with label Decoder"
+  },
+  "item.label.Kategorien": {
+    "message": "Categories",
+    "description": "Navbar item with label Kategorien"
+  },
+  "item.label.Labels": {
+    "message": "Labels",
+    "description": "Navbar item with label Labels"
+  },
+  "item.label.Premium": {
+    "message": "Premium",
+    "description": "Navbar item with label Premium"
+  },
+  "item.label.Einstellungen": {
+    "message": "Settings",
+    "description": "Navbar item with label Einstellungen"
+  },
+  "item.label.Papierkorb": {
+    "message": "Recycling Bin",
+    "description": "Navbar item with label Papierkorb"
+  },
+  "item.label.Locobox": {
+    "message": "Locobox",
+    "description": "Navbar item with label Locobox"
+  },
+  "item.label.Datenbank": {
+    "message": "Database",
+    "description": "Navbar item with label Datenbank"
+  }
+}

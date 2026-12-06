@@ -5,6 +5,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
+import Translate, {translate} from '@docusaurus/Translate';
 
 import styles from './index.module.css';
 
@@ -21,7 +22,7 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/generelles/generelles-erste-schritte">
-            Zur Dokumentation
+            <Translate id="homepage.cta">Zur Dokumentation</Translate>
           </Link>
         </div>
       </div>
@@ -34,7 +35,11 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="Offizielle Locobox Dokumentation mit Anleitungen, Funktionen und Hinweisen.">
+      description={translate({
+        id: 'homepage.description',
+        message:
+          'Offizielle Locobox Dokumentation mit Anleitungen, Funktionen und Hinweisen.',
+      })}>
       <HomepageHeader />
       <main>
         <HomepageFeatures />
