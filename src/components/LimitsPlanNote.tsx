@@ -1,5 +1,6 @@
 import Admonition from '@theme/Admonition';
 import Link from '@docusaurus/Link';
+import Translate, {translate} from '@docusaurus/Translate';
 
 /**
  * Gemeinsamer Hinweis zu Plan und Nutzungsgrenzen (Paywall/Limits in der App).
@@ -7,10 +8,30 @@ import Link from '@docusaurus/Link';
  */
 export default function LimitsPlanNote() {
   return (
-    <Admonition type="note" title="Limits und Plan">
-      Für diese Funktion können <strong>Nutzungsgrenzen</strong> oder{' '}
-      <strong>Regeln des jeweiligen Plans</strong> gelten. Einzelheiten dazu unter{' '}
-      <Link to="/docs/einstellungen/nutzung">Nutzung</Link>.
+    <Admonition
+      type="note"
+      title={translate({id: 'limitsPlanNote.title', message: 'Limits und Plan'})}>
+      <Translate
+        id="limitsPlanNote.body"
+        values={{
+          limits: (
+            <strong>
+              <Translate id="limitsPlanNote.limits">Nutzungsgrenzen</Translate>
+            </strong>
+          ),
+          rules: (
+            <strong>
+              <Translate id="limitsPlanNote.rules">Regeln des jeweiligen Plans</Translate>
+            </strong>
+          ),
+          link: (
+            <Link to="/docs/einstellungen/nutzung">
+              <Translate id="limitsPlanNote.link">Nutzung</Translate>
+            </Link>
+          ),
+        }}>
+        {'Für diese Funktion können {limits} oder {rules} gelten. Einzelheiten dazu unter {link}.'}
+      </Translate>
     </Admonition>
   );
 }

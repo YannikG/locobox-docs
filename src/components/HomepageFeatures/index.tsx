@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react';
 import clsx from 'clsx';
 import Heading from '@theme/Heading';
+import Translate, {translate} from '@docusaurus/Translate';
 import styles from './styles.module.css';
 
 type FeatureItem = {
@@ -11,33 +12,30 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Einfach nutzen',
+    title: translate({id: 'homepage.feature1.title', message: 'Einfach nutzen'}),
     imageSrc: require('@site/static/img/no-download.webp').default,
     description: (
-      <>
-        Locobox läuft direkt im Browser und ist ohne Installation nutzbar.
-        Sammlungsbestände lassen sich rasch erfassen und verwalten.
-      </>
+      <Translate id="homepage.feature1.description">
+        Locobox läuft direkt im Browser und ist ohne Installation nutzbar. Sammlungsbestände lassen sich rasch erfassen und verwalten.
+      </Translate>
     ),
   },
   {
-    title: 'Fokus auf die Sammlung',
+    title: translate({id: 'homepage.feature2.title', message: 'Fokus auf die Sammlung'}),
     imageSrc: require('@site/static/img/overview.webp').default,
     description: (
-      <>
-        Globale Suche, Zug-Builder und CSV-Import ermöglichen ein
-        effizientes Arbeiten mit dem gesamten Bestand.
-      </>
+      <Translate id="homepage.feature2.description">
+        Globale Suche, Zug-Builder und CSV-Import ermöglichen ein effizientes Arbeiten mit dem gesamten Bestand.
+      </Translate>
     ),
   },
   {
-    title: 'Modern und mobil',
+    title: translate({id: 'homepage.feature3.title', message: 'Modern und mobil'}),
     imageSrc: require('@site/static/img/mobile.webp').default,
     description: (
-      <>
-        Die Benutzeroberfläche ist für Mobilgeräte optimiert und funktioniert
-        auf Desktop und Smartphone gleichermassen verlässlich.
-      </>
+      <Translate id="homepage.feature3.description">
+        Die Benutzeroberfläche ist für Mobilgeräte optimiert und funktioniert auf Desktop und Smartphone gleichermassen verlässlich.
+      </Translate>
     ),
   },
 ];
